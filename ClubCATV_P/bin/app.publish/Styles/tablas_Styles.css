@@ -1,0 +1,113 @@
+﻿/* General */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2d4a7c; /* Azul oscuro */
+    color: #fff;
+    padding: 15px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+}
+
+.nav-links button {
+    background: none;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+    .nav-links button:hover {
+        background-color: #fff;
+        color: #2d4a7c;
+    }
+
+.repeater-wrapper {
+    display: flex;
+    flex-direction: row; /* Cambia la dirección a columna */
+    gap: 20px; /* Espaciado entre las secciones */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #f4f4f4;
+}
+
+/* Estilo para cada columna */
+.repeater-column {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+    /* Títulos de las columnas */
+    .repeater-column h2 {
+        margin-top: 0;
+        font-size: 20px;
+        color: #555;
+        text-align: center;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+
+    /* Pedidos dentro de cada columna */
+    .repeater-column div {
+        background-color: #f9f9f9;
+        margin-bottom: 15px;
+        border-radius: 5px;
+        border-left: 5px solid; /* Indica la categoría del pedido */
+        padding: 10px;
+    }
+
+    .repeater-column .sin-confirmar {
+        border-color: black;
+    }
+
+    .repeater-column .confirmados {
+        border-color: green;
+    }
+
+    .repeater-column .realizados {
+        border-color: blue;
+    }
+
+/* Productos dentro del pedido */
+.productos {
+    margin-left: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+    .productos p {
+        margin: 5px 0;
+    }
+
+/* Botones */
+button, input[type="submit"] {
+    padding: 8px 12px;
+    font-size: 14px;
+    background-color: #2d4a7c;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+    button:hover, input[type="submit"]:hover {
+        background-color: #1f3558;
+    }

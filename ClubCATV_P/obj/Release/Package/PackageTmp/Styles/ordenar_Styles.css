@@ -1,0 +1,151 @@
+﻿/* General */
+.aspNetHidden {
+    display: none;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html, form {
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2D4770;
+    color: #fff;
+    padding: 10px 20px;
+}
+
+    .navbar .menu-toggle {
+        background: none;
+        border: none;
+        font-size: 24px;
+        color: #fff;
+        cursor: pointer;
+        display: none;
+    }
+
+    .navbar .nav-links {
+        display: flex;
+        gap: 15px;
+    }
+
+    .navbar .nav-button {
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+        padding: 5px 10px;
+        border-radius: 4px;
+        transition: background-color 0.3s ease;
+    }
+
+        .navbar .nav-button:hover {
+            background-color: #555;
+        }
+
+    .navbar .cart-icon {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+    }
+
+        .navbar .cart-icon span {
+            margin-left: 5px;
+        }
+
+/* Popup */
+.cart-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 90%;
+    width: 400px;
+    z-index: 1000;
+}
+
+    .cart-popup.hidden {
+        display: none;
+    }
+
+/* Headings */
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    color: #555;
+    font-weight: 900; /* Grueso moderado */
+}
+.estado-token {
+    font-size: 24px;
+    cursor: pointer;
+    text-align: center;
+    display: inline-block;
+    margin: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar .menu-toggle {
+        display: block; /* Muestra el botón del menú en pantallas pequeñas */
+    }
+
+    .navbar .nav-links {
+        display: none; /* Oculta los enlaces del menú por defecto */
+        flex-direction: column; /* Apila los enlaces en una columna */
+    }
+
+        .navbar .nav-links.show {
+            display: flex; /* Muestra los enlaces del menú cuando se activa */
+        }
+}
+
+
+
+
+.imagen-ancha {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: 300px; /* Altura fija */
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    object-position: center; /* Centra la imagen dentro del contenedor */
+    display: block; /* Elimina cualquier margen blanco o inline gap */
+}
+
+.producto-boton {
+    display: inline-block; /* Para que los botones sean más pequeños y puedan alinearse en filas */
+    width: 250px; /* Ancho fijo para las tarjetas */
+    padding: 20px; /* Espaciado interno más grande para parecer una tarjeta */
+    margin: 15px; /* Espaciado alrededor de cada tarjeta */
+    border: 1px solid #ddd; /* Borde sutil */
+    border-radius: 8px; /* Esquinas redondeadas */
+    background-color: #fff; /* Fondo blanco */
+    color: #333; /* Texto oscuro */
+    font-size: 16px; /* Tamaño de fuente */
+    text-align: center; /* Centra el contenido */
+    cursor: pointer; /* Indica que es clickeable */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transición para el efecto hover */
+}
+
+    .producto-boton:hover {
+        transform: translateY(-5px); /* Levanta la tarjeta hacia arriba */
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+        background-color: #f9f9f9; /* Fondo ligeramente más claro */
+    }
+

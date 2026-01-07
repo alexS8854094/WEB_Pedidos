@@ -1,0 +1,133 @@
+﻿/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+form {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Encabezado */
+h2 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* Estilos de los formularios */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555555;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
+
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    select:focus {
+        border-color: #007bff;
+        outline: none;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    }
+
+/* Botones */
+button,
+input[type="button"],
+input[type="submit"] {
+    display: inline-block;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-right: 10px;
+}
+
+    button:hover,
+    input[type="button"]:hover,
+    input[type="submit"]:hover {
+        background-color: #0056b3;
+    }
+
+/* GridView */
+.gridview-container {
+    overflow-x: auto; /* Scroll horizontal si es necesario */
+    margin-top: 20px;
+}
+
+    .gridview-container table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .gridview-container th,
+    .gridview-container td {
+        text-align: left;
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+
+    .gridview-container th {
+        background-color: #f4f4f4;
+        font-weight: bold;
+        color: #333333;
+    }
+
+    .gridview-container tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .gridview-container tr:hover {
+        background-color: #f1f1f1;
+    }
+
+/* Responsividad */
+@media (max-width: 600px) {
+    form {
+        padding: 15px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    select {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    button,
+    input[type="button"],
+    input[type="submit"] {
+        font-size: 13px;
+        padding: 8px;
+    }
+}

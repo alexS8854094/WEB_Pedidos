@@ -1,0 +1,256 @@
+﻿body {
+    font-family: Poppins, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    color: #2b3a55;
+    text-align: center;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: #2D4770;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: relative;
+}
+/* Estilo del Modal */
+.modal {
+    display: none; /* Inicialmente oculto */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo opaco */
+    z-index: 9999; /* Asegura que el modal esté sobre el contenido */
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Contenido del modal */
+.modal-content {
+    background-color: #2b3a55;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 80%;
+    max-width: 400px; /* Ajusta el tamaño máximo */
+    margin: auto;
+}
+
+/* Estilo del botón de cerrar */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+    .close:hover {
+        color: #a7b5f5;
+    }
+
+
+/* Contenedor de usuario en la barra de navegación */
+.navbar-user-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Imagen del usuario */
+.navbar-user-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    transition: transform 0.3s ease;
+}
+
+    .navbar-user-img:hover {
+        transform: scale(1.1);
+    }
+
+/* Enlaces de navegación */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+
+    .nav-button:hover {
+        text-decoration: underline;
+    }
+
+/* Botón hamburguesa */
+.hamburger-menu {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+    display: none; /* Oculto en pantallas grandes */
+}
+
+/* Menú desplegable en móviles */
+.nav-links.hidden {
+    display: none;
+    flex-direction: column;
+    background-color: #2b3a55;
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+    .nav-links.hidden .nav-button {
+        padding: 10px 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+/* Contenido principal */
+.content {
+    padding: 50px 20px;
+}
+
+    .content h1 {
+        font-size: 130px; /* Tamaño más pequeño para móviles */
+        font-weight: bold;
+        color: #2b3a55;
+        margin: 0;
+    }
+
+    .content p {
+        font-size: 18px;
+        margin: 10px 0 30px;
+        color: #646464;
+    }
+
+/* Botones principales */
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.action-button {
+    background-color: #a7b5f5;
+    border: 2px solid #2b3a55;
+    border-radius: 25px;
+    color: #2b3a55;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 40px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .action-button:hover {
+        background-color: #d4d9f9;
+        color: #2b3a55;
+        transform: scale(1.05);
+    }
+
+/* Pie de página */
+.footer {
+    margin-top: 50px;
+    font-size: 14px;
+    color: #888;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .hamburger-menu {
+        display: block;
+    }
+
+    .nav-links {
+        display: none; /* Ocultar en dispositivos pequeños */
+    }
+
+        .nav-links.hidden {
+            display: flex; /* Mostrar al activarse */
+        }
+
+    .content h1 {
+        font-size: 48px; /* Ajustar tamaño para móviles */
+    }
+
+    .content p {
+        font-size: 16px;
+    }
+
+    .action-button {
+        padding: 12px 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content h1 {
+        font-size: 70px; /* Más pequeño en pantallas pequeñas */
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .action-button {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+}
+
+/* Imagen ajustada al contenedor */
+.imagen-ancha {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: 300px; /* Altura fija */
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    object-position: center; /* Centra la imagen dentro del contenedor */
+    display: block; /* Elimina cualquier margen blanco o inline gap */
+}
+
+/* Estilo de botones en productos (tarjetas) */
+.producto-boton {
+    display: inline-block; /* Hace que los botones se alineen en fila */
+    width: 250px; /* Ancho fijo para las tarjetas */
+    padding: 20px; /* Espaciado interno más grande */
+    margin: 15px; /* Espaciado alrededor de cada tarjeta */
+    border: 1px solid #ddd; /* Borde sutil */
+    border-radius: 8px; /* Esquinas redondeadas */
+    background-color: #fff; /* Fondo blanco */
+    color: #333; /* Texto oscuro */
+    font-size: 16px; /* Tamaño de la fuente */
+    text-align: center; /* Centra el texto dentro del botón */
+    cursor: pointer; /* Indica que es clickeable */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Transición suave para efectos */
+}
+
+    .producto-boton:hover {
+        transform: translateY(-5px); /* Levanta la tarjeta ligeramente hacia arriba */
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada al pasar el mouse */
+        background-color: #f9f9f9; /* Fondo más claro en hover */
+    }

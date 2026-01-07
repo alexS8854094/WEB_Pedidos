@@ -1,0 +1,322 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|c:\\users\\salin\\desktop\\clubcatv_p\\clubcatv_p\\pages\\tablas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\tablas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\ordenar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\ordenar.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\ordenar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\ordenar.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\historial.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\historial.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\cambiarcontrasena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\cambiarcontrasena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\buscar_productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\buscar_productos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\bitacora.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\bitacora.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\agregarusuario.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\agregarusuario.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\buscar_productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\buscar_productos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\prueba.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\prueba.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\tablas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\tablas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\data\\club_catvdataset.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\data\\club_catvdataset.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\data\\club_catvdataset.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\data\\club_catvdataset.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\data\\club_catvdataset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\data\\club_catvdataset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\pages\\prueba.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\pages\\prueba.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|C:\\Users\\salin\\Desktop\\ClubCATV_P\\clubcatv_p\\dal\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6399E198-6DA4-4B50-869B-8673CD1FDB09}|ClubCATV_P\\ClubCATV_P.csproj|solutionrelative:clubcatv_p\\dal\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tablas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Tablas.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\Tablas.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Tablas.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\Tablas.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T16:22:13.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "buscar_productos.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\buscar_productos.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\buscar_productos.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\buscar_productos.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\buscar_productos.aspx.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAIwL4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T13:09:06.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Historial.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Historial.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\Historial.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Historial.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\Historial.aspx.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T14:27:28.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\login.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\login.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\login.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\login.aspx.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T21:45:46.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ordenar.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\ordenar.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\ordenar.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\ordenar.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\ordenar.aspx.cs",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAqwOEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-26T15:01:36.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Prueba.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Prueba.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\Prueba.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Prueba.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\Prueba.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIAwwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T17:19:59.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Web.config",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Web.config",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Web.config",
+              "RelativeToolTip": "ClubCATV_P\\Web.config",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-01-07T22:44:44.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ordenar.aspx",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\ordenar.aspx",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\ordenar.aspx",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\ordenar.aspx",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\ordenar.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-23T13:17:44.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AgregarUsuario.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\AgregarUsuario.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\AgregarUsuario.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\AgregarUsuario.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\AgregarUsuario.aspx.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T14:26:13.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bitacora.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Bitacora.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\Bitacora.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Bitacora.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\Bitacora.aspx.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-10T14:26:22.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Tablas.aspx",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Tablas.aspx",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\Tablas.aspx",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Tablas.aspx",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\Tablas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-03T21:26:14.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CambiarContrasena.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\CambiarContrasena.aspx.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\CambiarContrasena.aspx.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\CambiarContrasena.aspx.cs",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\CambiarContrasena.aspx.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwA0AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-09T21:47:47.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "buscar_productos.aspx",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\buscar_productos.aspx",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\buscar_productos.aspx",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\buscar_productos.aspx",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\buscar_productos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-11-23T13:08:11.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CLUB_CATVDataSet.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Data\\CLUB_CATVDataSet.Designer.vb",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Data\\CLUB_CATVDataSet.Designer.vb",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Data\\CLUB_CATVDataSet.Designer.vb",
+              "RelativeToolTip": "ClubCATV_P\\Data\\CLUB_CATVDataSet.Designer.vb",
+              "ViewState": "AgIAAPsBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-09T17:09:56.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CLUB_CATVDataSet.vb",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Data\\CLUB_CATVDataSet.vb",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Data\\CLUB_CATVDataSet.vb",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Data\\CLUB_CATVDataSet.vb",
+              "RelativeToolTip": "ClubCATV_P\\Data\\CLUB_CATVDataSet.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-01-09T17:09:59.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Prueba.aspx",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Prueba.aspx",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Pages\\Prueba.aspx",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Pages\\Prueba.aspx",
+              "RelativeToolTip": "ClubCATV_P\\Pages\\Prueba.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-09T17:16:46.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CLUB_CATVDataSet.xsc",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Data\\CLUB_CATVDataSet.xsc",
+              "RelativeDocumentMoniker": "ClubCATV_P\\Data\\CLUB_CATVDataSet.xsc",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\Data\\CLUB_CATVDataSet.xsc",
+              "RelativeToolTip": "ClubCATV_P\\Data\\CLUB_CATVDataSet.xsc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001612|",
+              "WhenOpened": "2025-01-09T17:10:01.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\DAL\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "ClubCATV_P\\DAL\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\salin\\Desktop\\ClubCATV_P\\ClubCATV_P\\DAL\\ConexionDB.cs",
+              "RelativeToolTip": "ClubCATV_P\\DAL\\ConexionDB.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAhwAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T17:41:39.505Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
